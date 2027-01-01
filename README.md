@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Shirvan 👋
 
-<!--
-**zalovshirvan/zalovshirvan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Science enthusiast turning real-world data into insights, models and interactive dashboards.**
 
-Here are some ideas to get you started:
+I work with real datasets, build machine learning models and present the results in interactive dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 🎓 MBA in Blockchain Technology Management, Azerbaijan State Economic University (UNEC)
+- 📊 Data analysis, machine learning and visualization
+- 🌱 Building my data science portfolio, one project at a time
+
+## Featured Project
+
+### [🛒 Online Shoppers Purchase Prediction](https://github.com/zalovshirvan/online-shoppers-purchase-prediction)
+
+A Random Forest model and Streamlit dashboard that predict whether an online store visit will end in a purchase. Test result: **ROC-AUC 0.93**.
+
+## Tools
+
+Python · pandas · scikit-learn · matplotlib · seaborn · Streamlit · Jupyter
